@@ -1,0 +1,6 @@
+.DS_Store
+TestApiTutorial/bin/
+TestApiTutorial/obj/
+TestApiTutorial/Properties/
+TestApiTutorial/appsettings.json
+TestApiTutorial/appsettings.Development.json
