@@ -4,3 +4,8 @@ TestApiTutorial/obj/
 TestApiTutorial/Properties/
 TestApiTutorial/appsettings.json
 TestApiTutorial/appsettings.Development.json
+TaskApi/bin/
+TaskApi/obj/
+TaskApi/Properties/
+TaskApi/appsettings.json
+TaskApi/appsettings.Development.json
